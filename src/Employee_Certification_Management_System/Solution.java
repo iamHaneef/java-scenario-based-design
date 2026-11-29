@@ -1,4 +1,4 @@
-package EmployeeCertificationManagementSystem;
+package Employee_Certification_Management_System;
 
 import java.util.*;
 

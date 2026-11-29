@@ -8,9 +8,9 @@ A collection of real-world, scenario-based Java applications built to practice *
 
 | Module | Domain | Description |
 | :--- | :--- | :--- |
-| 🎓 **`EmployeeCertificationManagementSystem`** | HR & Compliance | Tracks employee profiles, earned certifications, validity/renewal statuses, and qualification records. |
-| 🚌 **`PassengerPaymentTracker`** | Transit & Billing | Manages passenger fare transactions, payment statuses, and travel billing records. |
-| 📊 **`ProgramPopularityTracker`** | Analytics & Engagement | Monitors program enrollment and usage metrics to rank and evaluate popularity trends. |
+| 🎓 **`Employee_Certification_Management_System`** | HR & Compliance | Tracks employee profiles, earned certifications, validity/renewal statuses, and qualification records. |
+| 🚌 **`Passenger_Payment_Tracker`** | Transit & Billing | Manages passenger fare transactions, payment statuses, and travel billing records. |
+| 📊 **`Program_Popularity_Tracker`** | Analytics & Engagement | Monitors program enrollment and usage metrics to rank and evaluate popularity trends. |
 
 ---
 
@@ -28,9 +28,9 @@ A collection of real-world, scenario-based Java applications built to practice *
 ```text
 java-scenario-based-design/
 ├── src/
-│   ├── EmployeeCertificationManagementSystem/
-│   ├── PassengerPaymentTracker/
-│   └── ProgramPopularityTracker/
+│   ├── Employee_Certification_Management_System/
+│   ├── Passenger_Payment_Tracker/
+│   └── Program_Popularity_Tracker/
 ├── .gitignore
 └── README.md
 ```
@@ -53,7 +53,7 @@ java-scenario-based-design/
    ```
 
 2. **Compile and run any scenario:**
-    - **Using IntelliJ IDEA:** Open the project folder and run the main driver class inside `EmployeeCertificationManagementSystem`, `PassengerPaymentTracker`, or `ProgramPopularityTracker`.
+    - **Using IntelliJ IDEA:** Open the project folder and run the main driver class inside `Employee_Certification_Management_System`, `Passenger_Payment_Tracker`, or `Program_Popularity_Tracker`.
     - **Using Terminal / CLI:**
       ```bash
       javac -d out src/<ScenarioFolder>/*.java

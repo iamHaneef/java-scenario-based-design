@@ -1,4 +1,4 @@
-package ProgramPopularityTracker;
+package Program_Popularity_Tracker;
 
 import java.util.*;
 
